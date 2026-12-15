@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "activeProgramId": "study",
+  "programs": [{
+    "id": "study",
+    "name": "旧版学习项目",
+    "stages": [{
+      "id": "intro",
+      "name": "基础",
+      "items": [{
+        "type": "course",
+        "id": "course",
+        "title": "课程",
+        "lectures": [{"id": "lesson", "title": "第一节"}]
+      }]
+    }]
+  }],
+  "progressByProgram": {
+    "study": {"items": {"course": {"status": "completed", "completedSubTaskIds": ["lesson"]}}}
+  },
+  "tasks": [{
+    "id": "task",
+    "title": "第一节",
+    "programId": "study",
+    "done": true,
+    "source": {"programId": "study", "stageId": "intro", "itemId": "course", "subTaskId": "lesson"}
+  }]
+}

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="40" android:viewportHeight="40">
+    <path android:fillColor="@color/waymark_surface" android:pathData="M0,0h40v40h-40z" />
+    <group android:translateX="4" android:translateY="4">
+        <path android:strokeColor="#212321" android:strokeWidth="4.4"
+            android:pathData="M2,7 L9,25 16,10 23,25 27,15" />
+        <path android:fillColor="#BD4025"
+            android:pathData="M24.3,6 a3.7,3.7 0,1 0,7.4 0 a3.7,3.7 0,1 0,-7.4 0" />
+    </group>
+</vector>
